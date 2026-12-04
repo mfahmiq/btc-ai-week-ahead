@@ -1,0 +1,1 @@
+Next week an AI agent will buy exactly one Bitcoin, lose the private key in a context window, and Bitcoin's scarcity will increase by exactly one.
